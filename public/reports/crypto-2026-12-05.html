@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026年12月5日加密市场日报：BTC超跌但趋势仍弱，优先防守与观察</title>
+  <style>
+    :root { color-scheme: light; --ink: #1A1A1A; --muted: #8E8E93; --paper: #F5F7FA; --panel: #FFFFFF; --line: #E2E8F0; --accent: #FF3B30; --hot: #007AFF; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, "Helvetica Neue", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--paper); color: var(--ink); }
+    a { color: inherit; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 34px 20px 56px; }
+    header { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(280px, .7fr); gap: 28px; align-items: end; padding: 34px 0 28px; border-bottom: 1px dashed var(--line); }
+    .date { color: var(--accent); font-weight: 700; margin-bottom: 14px; text-transform: uppercase; }
+    h1 { font-size: clamp(34px, 6vw, 68px); line-height: .95; letter-spacing: 0; margin: 0; max-width: 820px; font-weight: 700; }
+    .brief { font-size: 20px; line-height: 1.65; color: var(--muted); margin: 0; font-weight: 300; }
+    section { padding: 28px 0; border-bottom: 1px dashed var(--line); }
+    h2 { font-size: 22px; margin: 0 0 18px; font-weight: 700; }
+    .market { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 12px; }
+    .coin, .event { background: var(--panel); border: 1px dashed var(--line); border-radius: 2px; padding: 16px; box-shadow: none; }
+    .coin b { display: block; font-size: 15px; margin-bottom: 8px; }
+    .price { font-size: 22px; font-weight: 300; font-family: Inter, "Helvetica Neue", sans-serif; }
+    .change { margin-top: 8px; color: var(--muted); font-size: 14px; font-weight: 300; }
+    .up { color: var(--accent); }
+    .down { color: var(--hot); }
+    .summary-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; padding: 0; margin: 0; list-style: none; }
+    .summary-list li { background: var(--panel); border: 1px dashed var(--line); border-left: 2px solid var(--accent); padding: 12px 14px; line-height: 1.6; font-weight: 300; }
+    .events { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+    .tag { display: inline-block; color: var(--ink); font-size: 12px; font-weight: 700; margin-bottom: 10px; letter-spacing: .08em; text-transform: uppercase; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 3px 0; }
+    .event h3 { font-size: 18px; line-height: 1.35; margin: 0 0 10px; font-weight: 700; }
+    .event p { color: var(--muted); line-height: 1.65; margin: 0 0 12px; font-weight: 300; }
+    .impact { font-size: 14px; color: var(--ink); font-weight: 300; }
+    .columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+    .portfolio-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 22px; }
+    .portfolio-card { background: var(--panel); border: 1px dashed var(--line); border-radius: 2px; padding: 14px 16px; box-shadow: none; }
+    .portfolio-card span { display: block; color: var(--muted); font-size: 13px; margin-bottom: 8px; }
+    .portfolio-card b { font-size: 21px; font-weight: 300; font-family: Inter, "Helvetica Neue", sans-serif; }
+    .table-wrap { margin-top: 18px; overflow-x: auto; }
+    .table-wrap h3 { margin: 0 0 10px; font-size: 16px; }
+    table { width: 100%; border-collapse: collapse; min-width: 680px; background: var(--panel); border: 1px dashed var(--line); border-radius: 2px; overflow: hidden; box-shadow: none; }
+    th, td { padding: 11px 12px; border-bottom: 1px dashed var(--line); text-align: left; font-size: 14px; white-space: nowrap; font-weight: 300; }
+    th { color: var(--muted); font-size: 12px; text-transform: uppercase; font-weight: 700; }
+    tr:last-child td { border-bottom: 0; }
+    .notice { background: var(--panel); border: 1px dashed var(--line); border-radius: 2px; padding: 16px; color: var(--muted); line-height: 1.6; font-weight: 300; }
+    .action { display: inline-block; min-width: 56px; padding: 4px 0; border-radius: 0; text-align: center; font-size: 12px; font-weight: 700; background: transparent; color: var(--ink); border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; text-transform: uppercase; }
+    .action-buy, .action-add { color: var(--accent); }
+    .action-reduce, .action-sell { color: var(--hot); }
+    .plain-list { margin: 0; padding-left: 18px; color: var(--muted); line-height: 1.8; }
+    footer { padding-top: 24px; color: var(--muted); font-size: 13px; line-height: 1.6; font-weight: 300; }
+    @media (max-width: 760px) { header { grid-template-columns: 1fr; } .brief { font-size: 18px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="date">2026-12-05 · Crypto Daily</div>
+        <h1>2026年12月5日加密市场日报：BTC超跌但趋势仍弱，优先防守与观察</h1>
+      </div>
+      <p class="brief">主流币大幅下挫，BTC与ETH技术面仍偏空；超卖反弹或出现，但尚未形成反转信号。</p>
+    </header>
+    <section><h2>Market Snapshot</h2><div class="market">
+          <div class="coin">
+            <b>Bitcoin · BTC</b>
+            <div class="price">$44,873.00</div>
+            <div class="change down">24h -12.78%</div>
+          </div>
+          <div class="coin">
+            <b>Ethereum · ETH</b>
+            <div class="price">$1,406.29</div>
+            <div class="change down">24h -10.17%</div>
+          </div>
+          <div class="coin">
+            <b>BNB · BNB</b>
+            <div class="price">$440.56</div>
+            <div class="change down">24h -12.98%</div>
+          </div>
+          <div class="coin">
+            <b>XRP · XRP</b>
+            <div class="price">$0.74</div>
+            <div class="change down">24h -11.66%</div>
+          </div>
+          <div class="coin">
+            <b>Solana · SOL</b>
+            <div class="price">$57.49</div>
+            <div class="change down">24h -14.19%</div>
+          </div>
+          <div class="coin">
+            <b>Dogecoin · DOGE</b>
+            <div class="price">$0.05</div>
+            <div class="change down">24h -15.98%</div>
+          </div></div></section>
+    
+    <section>
+      <h2>OKX Portfolio</h2>
+      <div class="portfolio-summary">
+        <div class="portfolio-card">
+          <span>Total Equity</span>
+          <b>$171.26</b>
+        </div>
+        <div class="portfolio-card">
+          <span>Adjusted Equity</span>
+          <b>-</b>
+        </div>
+        <div class="portfolio-card">
+          <span>Initial Margin</span>
+          <b>-</b>
+        </div>
+        <div class="portfolio-card">
+          <span>Maintenance Margin</span>
+          <b>-</b>
+        </div></div>
+      <div class="table-wrap">
+        <h3>Asset Balances</h3>
+        <table>
+          <thead><tr><th>Asset</th><th>Equity</th><th>Cash</th><th>USD Value</th><th>Spot Avg Price</th><th>Spot Upnl</th><th>Position Upnl</th></tr></thead>
+          <tbody>
+          <tr>
+            <td>BTC</td>
+            <td>0.00273701</td>
+            <td>0.00273701</td>
+            <td>$122.80</td>
+            <td>62,922.234</td>
+            <td>$-49.42</td>
+            <td>$0.00</td>
+          </tr>
+          <tr>
+            <td>USDT</td>
+            <td>47.9745</td>
+            <td>0.05851624</td>
+            <td>$47.90</td>
+            <td>-</td>
+            <td>-</td>
+            <td>$-219.04</td>
+          </tr>
+          <tr>
+            <td>AVAX</td>
+            <td>0.07338369</td>
+            <td>0.07338369</td>
+            <td>$0.40</td>
+            <td>8.8968</td>
+            <td>$-0.25</td>
+            <td>$0.00</td>
+          </tr>
+          <tr>
+            <td>ETH</td>
+            <td>0.00009619</td>
+            <td>0.00009619</td>
+            <td>$0.14</td>
+            <td>-</td>
+            <td>-</td>
+            <td>$0.00</td>
+          </tr>
+          <tr>
+            <td>BETH</td>
+            <td>0.00001456</td>
+            <td>0.00001456</td>
+            <td>$0.02</td>
+            <td>-</td>
+            <td>-</td>
+            <td>$0.00</td>
+          </tr>
+          <tr>
+            <td>HYPE</td>
+            <td>0.0000372</td>
+            <td>0.0000372</td>
+            <td>$0.00</td>
+            <td>-</td>
+            <td>-</td>
+            <td>$0.00</td>
+          </tr>
+          <tr>
+            <td>LIT</td>
+            <td>0.000274</td>
+            <td>0.000274</td>
+            <td>$0.00</td>
+            <td>1.5315</td>
+            <td>$0.00</td>
+            <td>$0.00</td>
+          </tr>
+          <tr>
+            <td>BNB</td>
+            <td>0.0000006</td>
+            <td>0.0000006</td>
+            <td>$0.00</td>
+            <td>-</td>
+            <td>-</td>
+            <td>$0.00</td>
+          </tr>
+          <tr>
+            <td>BERA</td>
+            <td>0.000876</td>
+            <td>0.000876</td>
+            <td>$0.00</td>
+            <td>7.9618</td>
+            <td>$-0.01</td>
+            <td>$0.00</td>
+          </tr>
+          <tr>
+            <td>SONIC</td>
+            <td>0.00366546</td>
+            <td>0.00366546</td>
+            <td>$0.00</td>
+            <td>0.71501</td>
+            <td>$-0.00</td>
+            <td>$0.00</td>
+          </tr>
+          <tr>
+            <td>OKSOL</td>
+            <td>0.00000018</td>
+            <td>0.00000018</td>
+            <td>$0.00</td>
+            <td>-</td>
+            <td>-</td>
+            <td>$0.00</td>
+          </tr>
+          <tr>
+            <td>SOL</td>
+            <td>0.00000003</td>
+            <td>0.00000003</td>
+            <td>$0.00</td>
+            <td>-</td>
+            <td>-</td>
+            <td>$0.00</td>
+          </tr></tbody>
+        </table>
+      </div>
+      <div class="table-wrap">
+        <h3>Open Positions</h3>
+        <table>
+          <thead><tr><th>Instrument</th><th>Side</th><th>Size</th><th>Avg Price</th><th>Mark Price</th><th>Position Upnl</th><th>PnL %</th></tr></thead>
+          <tbody>
+          <tr>
+            <td>HYPE-USDT-SWAP</td>
+            <td>long</td>
+            <td>67</td>
+            <td>92.723</td>
+            <td>60.031</td>
+            <td>$-219.04</td>
+            <td>-105.77%</td>
+          </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section>
+      <h2>Technical Outlook</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Coin</th><th>Action</th><th>Now</th><th>Expected</th><th>Time</th><th>Probability</th><th>Reason</th><th>Risk</th></tr></thead>
+          <tbody>
+          <tr>
+            <td>BTC</td>
+            <td><span class="action action-hold">hold</span></td>
+            <td>$44,930.80</td>
+            <td>$41,540.70</td>
+            <td>1-2周</td>
+            <td>71%</td>
+            <td>账户持有BTC现货。8小时和24小时均为偏空结构，RSI分别约15.55和12.39，价格接近布林带下轨；虽然超卖反弹概率上升，但尚未出现趋势反转信号。</td>
+            <td>若有效跌破41540.7美元，可能下探约40409.95美元；反弹失败时不应因RSI过低而盲目加仓。</td>
+          </tr>
+          <tr>
+            <td>ETH</td>
+            <td><span class="action action-reduce">reduce</span></td>
+            <td>$1,409.65</td>
+            <td>$1,322.96</td>
+            <td>1-2周</td>
+            <td>71%</td>
+            <td>账户有极少量ETH现货。双周期均为偏空，24小时RSI仅16.75，短线可能反弹，但趋势尚未转强，适合降低风险敞口而非追跌。</td>
+            <td>若1322.96美元失守，技术模型给出的进一步下行参考约1284.48美元；当前持仓极小，无需因低价大幅交易。</td>
+          </tr>
+          <tr>
+            <td>SOL</td>
+            <td><span class="action action-reduce">reduce</span></td>
+            <td>$57.57</td>
+            <td>$51.9</td>
+            <td>1-2周</td>
+            <td>71%</td>
+            <td>账户有极少量SOL现货。8小时与24小时动量均为负，8小时成交量比1.77，尚无可靠反转确认；可缩减名义敞口，等待51.9美元附近企稳。</td>
+            <td>51.9美元为双周期共同支撑，跌破后弱势可能延续；SOL近期波动较高，小仓位也需严格控制单笔损失。</td>
+          </tr>
+          <tr>
+            <td>BNB</td>
+            <td><span class="action action-watch">watch</span></td>
+            <td>$440.56</td>
+            <td>-</td>
+            <td>待确认</td>
+            <td>%</td>
+            <td>账户仅持有可忽略数量的BNB现货，24小时市场跌幅为12.98%；由于缺少完整8小时和24小时技术分析，暂不执行方向性交易。</td>
+            <td>BNB与整个市场风险偏好相关，若去杠杆继续，低流动性山寨币可能出现更深回撤。</td>
+          </tr>
+          <tr>
+            <td>ZEC</td>
+            <td><span class="action action-watch">watch</span></td>
+            <td>$835.50</td>
+            <td>$984.26</td>
+            <td>2-4天</td>
+            <td>60%</td>
+            <td>8小时为偏多结构，RSI约56、MACD柱为正且成交量扩张，目标可看至984.26美元；但24小时仍为中性，尚未形成双周期共振。</td>
+            <td>24小时EMA20约857.20美元，重新站稳前不宜追高；若回落，8小时参考支撑约682.98美元。</td>
+          </tr>
+          <tr>
+            <td>PAXG</td>
+            <td><span class="action action-watch">watch</span></td>
+            <td>$3,758.60</td>
+            <td>$3,790.78</td>
+            <td>1-2周</td>
+            <td>57%</td>
+            <td>8小时与24小时价格均高于EMA20，MACD柱和动量为正，适合作为弱势环境中的相对强势观察标的。</td>
+            <td>8小时布林带位置已接近上沿，短线追涨空间有限；3568.4美元为8小时参考支撑。</td>
+          </tr>
+          <tr>
+            <td>XSNXX</td>
+            <td><span class="action action-watch">watch</span></td>
+            <td>$2.637</td>
+            <td>$3.0456</td>
+            <td>2-4天</td>
+            <td>64%</td>
+            <td>8小时和24小时均为偏多结构，RSI约61至62、MACD柱为正，技术评分在候选资产中较高，但24小时成交量比仅0.56。</td>
+            <td>24小时EMA20约2.628美元，跌破后动能优势减弱；8小时参考支撑约1.888美元，且该资产波动较大。</td>
+          </tr>
+          <tr>
+            <td>XSOXS</td>
+            <td><span class="action action-watch">watch</span></td>
+            <td>$46.85</td>
+            <td>$49.469</td>
+            <td>1-2周</td>
+            <td>50%</td>
+            <td>8小时为中性且动能略偏正，但24小时仍偏空，RSI约31、MACD柱为负，双周期信号冲突。</td>
+            <td>24小时模型参考目标约37.12美元；在重新站稳EMA20前不宜按8小时信号追涨。</td>
+          </tr></tbody>
+        </table>
+      </div>
+    </section>
+    <section><h2>Market in Brief</h2><ul class="summary-list"><li>主流加密资产全面下跌：BTC 24小时跌12.78%，ETH跌10.17%，SOL跌14.19%，DOGE跌15.98%。</li><li>BTC 7日累计下跌25.77%，ETH下跌15.86%，市场风险偏好明显恶化。</li><li>BTC、ETH、SOL的8小时和24小时技术指标均偏空，RSI分别降至15.55、26.91和20.95附近。</li><li>BTC、ETH、SOL价格接近布林带下轨，存在技术性反弹条件，但趋势反转仍需进一步观察。</li><li>OKX账户总权益约171.26美元，另有HYPE-USDT永续多头，当前浮亏约219.04美元，需优先控制杠杆风险。</li></ul></section>
+    <section><h2>Key Events</h2><div class="events">
+        <article class="event">
+          <span class="tag">市场风险</span>
+          <h3>BTC跌破42000美元，恐惧与贪婪指数降至8</h3>
+          <p>CoinDesk报道，BTC一度跌破42000美元，恐惧与贪婪指数降至8，市场处于极度恐惧状态。</p>
+          <div class="impact">风险资产情绪显著恶化，短线可能因超卖出现反弹，但波动和强平风险仍高。</div>
+          <p><a href="https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed" target="_blank" rel="noreferrer">Source</a></p>
+        </article>
+        <article class="event">
+          <span class="tag">杠杆风险</span>
+          <h3>行业范围内出现保证金追缴</h3>
+          <p>Maple Finance表示，BTC大跌后行业正在发出保证金追缴，机构借款人目前均保持响应。</p>
+          <div class="impact">去杠杆过程可能继续放大卖压，并影响交易对手和借贷市场的风险定价。</div>
+          <p><a href="https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says" target="_blank" rel="noreferrer">Source</a></p>
+        </article>
+        <article class="event">
+          <span class="tag">机构借贷</span>
+          <h3>Trump Media据报面临BTC抵押贷款保证金追缴</h3>
+          <p>据报道，Trump Media已向Blockchain.com支付2500万美元，以应对2亿美元BTC抵押贷款的保证金要求。</p>
+          <div class="impact">若贷款方进一步处置抵押品，可能增加现货抛压；公开信息尚未确认其是否已行使相关权利。</div>
+          <p><a href="https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761" target="_blank" rel="noreferrer">Source</a></p>
+        </article>
+        <article class="event">
+          <span class="tag">链上资金流</span>
+          <h3>BTC交易所流入升至FTX崩盘以来最高水平</h3>
+          <p>BTC跌破50000美元之际，交易所流入激增，投资者亏损据报道达到约40亿美元。</p>
+          <div class="impact">交易所流入增加通常反映潜在卖压，但仍需结合稳定币流入、实际净流出和长期持有者行为观察。</div>
+          <p><a href="https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noreferrer">Source</a></p>
+        </article>
+        <article class="event">
+          <span class="tag">技术升级</span>
+          <h3>比特币开发者提出抗量子交易所需的三项改动</h3>
+          <p>相关提案涉及签名方案、Bitcoin Script规则以及至少一种新的输出类型。</p>
+          <div class="impact">短期内更多体现情绪和叙事扰动，长期则关系到BTC在量子威胁下的协议演进，需观察提案进展。</div>
+          <p><a href="https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/" target="_blank" rel="noreferrer">Source</a></p>
+        </article>
+        <article class="event">
+          <span class="tag">监管与托管</span>
+          <h3>Payward推进美国加密信托银行申请</h3>
+          <p>Kraken母公司Payward已跨过成为美国加密信托银行的关键门槛，拟提供联邦监管下的加密资产托管服务。</p>
+          <div class="impact">若最终获批，有助于机构托管和合规渠道建设，属于中长期制度利好，短线价格影响有限。</div>
+          <p><a href="https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank" target="_blank" rel="noreferrer">Source</a></p>
+        </article>
+        <article class="event">
+          <span class="tag">资产风险</span>
+          <h3>XRP距离一笔Maple贷款保证金触发位仅约2.2%</h3>
+          <p>CryptoSlate称，在相关余额不变的假设下，XRP再下跌约2.2%可能触发一笔4160万美元贷款的保证金要求。</p>
+          <div class="impact">XRP短线存在潜在强平链条，但触发条件取决于贷款条款和抵押品变化，仍需进一步确认。</div>
+          <p><a href="https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/" target="_blank" rel="noreferrer">Source</a></p>
+        </article></div></section>
+    <section class="columns">
+      <div><h2>Watch Next</h2><ul class="plain-list"><li>BTC 41540.7美元：8小时与24小时共同支撑位，也是超跌反弹能否延续的重要观察位。</li><li>BTC 55000美元附近：接近8小时EMA20，重新站稳前仍只能视为弱势反弹。</li><li>ETH 1322.96美元：双周期共同支撑，若跌破则弱势结构可能延续。</li><li>SOL 51.9美元：双周期共同支撑，当前成交量放大且动量仍偏空。</li><li>PAXG 3758.6美元附近：短线动能改善但接近布林带上沿，适合观察回踩而非追涨。</li></ul></div>
+      <div><h2>Risk Notes</h2><ul class="plain-list"><li>BTC、ETH和SOL均处于严重超卖区间，但RSI低位不等于趋势反转，抢反弹应控制仓位。</li><li>OKX持有HYPE-USDT-SWAP三倍杠杆多头，标记价60.031美元，清算价53.253美元；该仓位浮亏约219.04美元，明显高于账户现货权益。</li><li>当前HYPE永续仓位与现货账户规模不匹配，应优先降低杠杆或缩减仓位，避免一次波动造成账户穿透。</li><li>市场处于极度恐惧和集中去杠杆阶段，新闻驱动的高波动可能造成止损滑点，不宜使用高杠杆抄底。</li><li>XRP、BNB等资产未提供完整技术分析结论，相关判断仅基于市场跌幅观察，不宜据此直接交易。</li></ul></div>
+    </section>
+    <footer>Generated at 2026-12-05 05:37 UTC. This automated report summarizes public information only and is not investment advice.</footer>
+  </div>
+</body>
+</html>
